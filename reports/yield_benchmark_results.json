@@ -1,0 +1,23 @@
+{
+  "best_model": "RandomForestRegressor",
+  "results": [
+    {
+      "model_name": "RandomForestRegressor",
+      "r2": 0.9877921316359333,
+      "rmse": 0.9410200453573967,
+      "mae": 0.3472113562282427
+    },
+    {
+      "model_name": "LGBMRegressor",
+      "r2": 0.9743929306800971,
+      "rmse": 1.3628840045351749,
+      "mae": 0.749711821943541
+    },
+    {
+      "model_name": "MLPRegressor",
+      "r2": 0.9860847307474705,
+      "rmse": 1.0046730739106968,
+      "mae": 0.5066558481751053
+    }
+  ]
+}

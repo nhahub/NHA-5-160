@@ -1,0 +1,26 @@
+{
+  "best_model": "RandomForestClassifier",
+  "results": [
+    {
+      "model_name": "RandomForestClassifier",
+      "accuracy": 0.990909090909091,
+      "macro_f1": 0.9908948561066659,
+      "macro_precision": 0.991538764266037,
+      "macro_recall": 0.9909090909090907
+    },
+    {
+      "model_name": "XGBClassifier",
+      "accuracy": 0.9863636363636363,
+      "macro_f1": 0.9863735958460859,
+      "macro_precision": 0.9877744126755985,
+      "macro_recall": 0.9863636363636363
+    },
+    {
+      "model_name": "MLPClassifier",
+      "accuracy": 0.9727272727272728,
+      "macro_f1": 0.9723622512827516,
+      "macro_precision": 0.9735600564967052,
+      "macro_recall": 0.9727272727272728
+    }
+  ]
+}

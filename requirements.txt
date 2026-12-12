@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+streamlit
+folium
+streamlit-folium
+scikit-learn
+pandas
+numpy
+seaborn
+matplotlib
+joblib
+requests
+pydantic
+mlflow
+xgboost
+lightgbm

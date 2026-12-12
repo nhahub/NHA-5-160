@@ -1,0 +1,25 @@
+# Python virtual environments & bytecode
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# IDE / Editor caches
+.vscode/
+.idea/
+.cursor/
+
+# Local MLflow tracking store (large model artifacts; production bundles live in models/)
+mlruns/
+mlflow.db
